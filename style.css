@@ -103,3 +103,35 @@ footer a { color: var(--muted); }
   .app-hero { grid-template-columns: 1fr; gap: 18px; }
   .app-hero img { width: 84px; height: 84px; border-radius: 20px !important; }
 }
+
+/* BookedUp page */
+.bu-promise { display: inline-block; margin: 6px 0 0; padding: 6px 14px; border-radius: 999px; font-weight: 600;
+  background: linear-gradient(135deg, #df179f, #6b2bd9); color: #fff; }
+.store { display: inline-grid; grid-template-columns: auto; line-height: 1.15; padding: 9px 18px; border-radius: 12px;
+  background: #111; color: #fff; text-decoration: none; min-width: 150px; position: relative; }
+.store-small { font-size: 11px; opacity: .85; }
+.store-big { font-size: 19px; font-weight: 700; letter-spacing: -0.01em; }
+.store .soon { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: #f07ad4; margin-top: 2px; }
+.store.live .soon { display: none; }
+.store[aria-disabled="true"] { cursor: default; opacity: .9; }
+@media (prefers-color-scheme: dark) { .store { background: #fff; color: #111; } .store .soon { color: #c2049a; } }
+.shots { display: flex; gap: 14px; overflow-x: auto; padding: 0 20px 36px; scroll-snap-type: x mandatory; max-width: var(--max); margin: 0 auto; }
+.shots img { width: 216px; height: auto; flex: none; border-radius: 18px; scroll-snap-align: start; box-shadow: 0 4px 18px rgba(20,24,36,.12); }
+.bu-steps h3 { margin-top: 6px; }
+.bu-steps p { color: var(--muted); margin: 0 0 8px; }
+.bu-steps > li { padding-bottom: 14px; }
+.fine { font-size: 14px; color: var(--muted); margin-top: 14px; max-width: 70ch; }
+.plans { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); margin-top: 18px; }
+.plan { border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; position: relative; background: var(--bg); }
+.plan.best { border: 2px solid #a521bc; box-shadow: 0 6px 28px rgba(165,33,188,.15); }
+.plan .price { font-size: 38px; font-weight: 700; letter-spacing: -0.02em; margin: 4px 0 0; }
+.plan .price span { font-size: 16px; font-weight: 500; color: var(--muted); }
+.pill { position: absolute; top: -13px; left: 22px; margin: 0; padding: 2px 12px; border-radius: 999px; font-size: 13px; font-weight: 700;
+  background: linear-gradient(135deg, #df179f, #6b2bd9); color: #fff; }
+.compare-wrap { overflow-x: auto; }
+table.compare { border-collapse: collapse; width: 100%; max-width: 620px; font-size: 16px; }
+.compare th, .compare td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--line); }
+.compare td { font-variant-numeric: tabular-nums; }
+.compare thead th { font-size: 13px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+.compare tr.us th, .compare tr.us td { font-weight: 700; color: #a521bc; }
+@media (prefers-color-scheme: dark) { .compare tr.us th, .compare tr.us td { color: #f07ad4; } .plan.best { border-color: #f07ad4; } }
