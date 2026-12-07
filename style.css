@@ -135,3 +135,7 @@ table.compare { border-collapse: collapse; width: 100%; max-width: 620px; font-s
 .compare thead th { font-size: 13px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
 .compare tr.us th, .compare tr.us td { font-weight: 700; color: #a521bc; }
 @media (prefers-color-scheme: dark) { .compare tr.us th, .compare tr.us td { color: #f07ad4; } .plan.best { border-color: #f07ad4; } }
+.story { max-width: 760px; }
+.story > p { margin: 0 0 14px; }
+.story .sig { margin-top: 20px; font-weight: 700; }
+.story .sig span { font-weight: 500; color: var(--muted); font-size: 15px; }
