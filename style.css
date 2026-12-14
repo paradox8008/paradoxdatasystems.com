@@ -139,3 +139,12 @@ table.compare { border-collapse: collapse; width: 100%; max-width: 620px; font-s
 .story > p { margin: 0 0 14px; }
 .story .sig { margin-top: 20px; font-weight: 700; }
 .story .sig span { font-weight: 500; color: var(--muted); font-size: 15px; }
+/* Business-type pages */
+.shots figure.shot { margin: 0; flex: none; width: 216px; scroll-snap-align: start; }
+.shots figure.shot img { width: 216px; }
+.shots figcaption { font-size: 14px; color: var(--muted); margin-top: 8px; text-align: center; }
+.shots-note { margin-top: -22px; margin-bottom: 26px; text-align: center; max-width: none; }
+.trades { line-height: 2; }
+.trade-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+.trade-links a { border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; text-decoration: none; background: var(--bg); }
+.shots:has(figure.shot) { justify-content: safe center; }
