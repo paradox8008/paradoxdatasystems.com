@@ -299,6 +299,7 @@ def page(t):
       <ul class="ticks"><li>Your own booking page, open 24/7.</li><li>Automatic texts from your own phone and email reminders.</li></ul>
     </div>
   </div>
+  <p class="paid"><strong>You choose how you get paid.</strong> Cash App, Venmo, PayPal, Zelle, Square or cash: money goes straight to you, and BookedUp never takes a cut. <span>Your payment app may charge its own fee.</span></p>
   <p class="fine">$7.77 a month on Google Play, $7.79 on the App Store. US prices. BookedUp Online renews monthly until you cancel. <a href="../../terms/#buying">How billing works</a></p>
 </div></section>
 
