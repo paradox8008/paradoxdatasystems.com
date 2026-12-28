@@ -126,6 +126,9 @@ footer a { color: var(--muted); }
 .plan.best { border: 2px solid #a521bc; box-shadow: 0 6px 28px rgba(165,33,188,.15); }
 .plan .price { font-size: 38px; font-weight: 700; letter-spacing: -0.02em; margin: 4px 0 0; }
 .plan .price span { font-size: 16px; font-weight: 500; color: var(--muted); }
+.plan .versus { margin: 6px 0 0; font-weight: 600; font-size: 15.5px; }
+.paid { margin: 22px 0 0; padding: 16px 20px; border-radius: var(--radius); background: var(--bg); border: 1px solid var(--line); font-size: 17px; }
+.paid span { color: var(--muted); font-size: 14.5px; }
 .pill { position: absolute; top: -13px; left: 22px; margin: 0; padding: 2px 12px; border-radius: 999px; font-size: 13px; font-weight: 700;
   background: linear-gradient(135deg, #df179f, #6b2bd9); color: #fff; }
 .compare-wrap { overflow-x: auto; }
